@@ -1,0 +1,4 @@
+trip_id,boat,majhi,depart_date,return_date,catch_kg,gross_sale_taka,arat_commission_pct,buyer_commission_pct,per_kg_charge_taka,fuel_taka,ice_taka,food_taka,other_cost_taka,dadon_taken_taka,dadon_repaid_taka,owner_share_pct,majhi_shares,crew_count,crew_advance_taka,majhi_advance_taka,recorded_owner_taka,recorded_crew_pool_taka
+T-001,MV Example-1,Example Majhi,2026-08-01,2026-08-12,1200,900000,5,5,10,180000,60000,45000,15000,500000,200000,50,2,18,120000,30000,,
+T-002,MV Example-1,Example Majhi,2026-08-20,2026-09-02,300,210000,5,5,10,170000,55000,42000,10000,0,100000,50,2,18,80000,20000,,
+T-003,MV Example-1,Example Majhi,2026-09-10,2026-09-21,1500,1150000,7,5,10,190000,65000,48000,12000,0,200000,50,2,18,100000,25000,,
